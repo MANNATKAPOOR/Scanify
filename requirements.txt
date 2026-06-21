@@ -1,0 +1,9 @@
+requests
+pytesseract
+easyocr
+opencv-python
+Pillow
+colorama
+fastapi
+uvicorn
+python-multipart
